@@ -26,6 +26,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0f753d81-b02d-496c-93d6-f6498fd9600c"
+      }
+    },
+    "owner": "evolving.tee"
   }
 }
